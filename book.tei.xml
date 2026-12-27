@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科守株》（1824 年寫本，千葉大學附屬圖書館亥鼻分館，國書 300055557） / Ganka shushu — An Edo-Period Japanese Manuscript on Eye Disorders (1824)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055557-ganka-shushu/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科守株」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055557">83752</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>手寫原欄由右至左，每欄另起一行。〔 〕標小字，〔右｜左〕標雙行小注。保留圈記、三角記號、假名及合字「ヿ」。〖 〗為暫讀，□ 為未辨。 ab represents one vertical column. Smaller handwriting is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><div><head>眼科守株</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/2"/>
+<ab xml:id="c003L01" type="label" n="L01">眼科守株</ab>
+<ab xml:id="c003L02" type="label" n="L02">風眼門</ab>
+<ab xml:id="c003L03" type="column" n="L03">此症ヲ<unclear>ヲ</unclear>クハ白眼ニ紫色ノ脉出テ黒眼ニ入<hi rend="small">赤黒ニシテ｜辰砂ノ如シ</hi>是ハコレ風毒ノ邪熱ニ依テ</ab>
+<ab xml:id="c003L04" type="column" n="L04">發ス<unclear>風</unclear>眼ノ上ニ又重テ客<unclear>風</unclear>ニ侵サルヽトキキワ血氣上ヲ責○眼腫或ハ<unclear>血</unclear>肉膜脉</ab>
+<ab xml:id="c003L05" type="column" n="L05">イテヽ痛テ黒眼ニ入或ハ濃汁アツテ甚タ疼痛スルモノヽ是ヲ急ニウテ<unclear>子</unclear>ツノ燒</ab>
+<ab xml:id="c003L06" type="column" n="L06">針カホヲ用ユルハ人ヲメ盲シムル者ニシテ可慎ヘシ<unclear>風</unclear>眼痊サルウチニ星出ル<unclear>モ</unclear>ハ</ab>
+<ab xml:id="c003L07" type="column" n="L07">△眞珠散　是ハ　玉花丹　宜シ△四物湯加<unclear>芒</unclear><hi rend="small">ス</hi>將<hi rend="small">大</hi>△<unclear>槐</unclear>木湯モ又、可ナリ</ab>
+<ab xml:id="c003L08" type="column" n="L08">○或ハ<unclear>風</unclear>眼ノ症ハ冷氣ニ中テ後ニワカニ又温ヲ得レハ冷氣却テ挾邪トナリニ<unclear>風</unclear>眼ヲ生</ab>
+<ab xml:id="c003L09" type="column" n="L09">スル也ソノ形血ヲ<unclear>ヲ</unclear>ク出テ赤努肉イテ頭痛甚シク眼ウツ腫テ疼痛シ薄キ膜筋</ab>
+<ab xml:id="c003L10" type="column" n="L10">ヲシク出テ眼開クコトヲ得ス背脊コハバリ七ノ<unclear>推</unclear>ノ傍甲<unclear>酉</unclear>ノ刻ヨリ身毛ヨタツヨウニ</ab>
+<ab xml:id="c003L11" type="column" n="L11">覺エ或ハ曉毎ニ眼甚タ疼痛スルコトヤリ</ab>
+<ab xml:id="c003L12" type="column" n="L12">聖明ニ三ツ　○<unclear>風</unclear>眼ニ痛甚キニハ丹<unclear>參</unclear>汁ヲ入ル　發疱或ハ打膿劑ホ</ab>
+<ab xml:id="c003L13" type="column" n="L13">○<unclear>風</unclear>眼　腫閉カタキニ症土肉多ク出ルニハ△白<unclear>參</unclear>散　石<unclear>美</unclear><hi rend="small">三ト</hi>　塩硝<hi rend="small">一ト</hi></ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">貝歯<hi rend="small">二ト</hi>　白<unclear>礬</unclear><hi rend="small">三両</hi>　硼砂<hi rend="small">一ト</hi>　以上極細末レハコマ汁而和メ眼上取ニ塗ル可シ</ab>
+<ab xml:id="c004R02" type="column" n="R02">○胞腫有ニハ　防風　羗活ヲ加四物湯山<unclear>梔</unclear><hi rend="small">大</hi>大黄加減用　病目風眼等</ab>
+<ab xml:id="c004R03" type="column" n="R03">ノ眼ウツ腫テ開難キ及冷眼目菌諸眼等ヲ治スルノ方春雪散主之</ab>
+<ab xml:id="c004R04" type="column" n="R04">△<unclear>槐</unclear>木湯　風眼及外障中障膜ケ一切諸眼ヲ治ス　歸　芎　<unclear>槐</unclear>木</ab>
+<ab xml:id="c004R05" type="column" n="R05">賊　芍　將　<unclear>梔</unclear>　風　耳　以上等分右散煎服</ab>
+<ab xml:id="c004R06" type="column" n="R06">△眞珠散　風毒之余血外障ト反スルカ又星ヲ生スルヲ治ス　脳　珠<hi rend="small">各一戔</hi></ab>
+<ab xml:id="c004R07" type="column" n="R07">寒水石　蓬砂　辰砂<hi rend="small">各二戔</hi>　右細末蜜煉大皆ニ点ス</ab>
+<ab xml:id="c004R08" type="column" n="R08">△敗毒散　風温ノ熱去リ疼痛ヲ止血ノ滯留ヲ除ク　茯　芎　羌</ab>
+<ab xml:id="c004R09" type="column" n="R09">芍　耳　前　只　吉　柴　又薄荷ヲ加テ可ナリ</ab>
+<ab xml:id="c004R10" type="column" n="R10">△撥雲散　男女風毒上焦ヲ攻涙ヲ多ク出テ開キ難ヲ治ス</ab>
+<ab xml:id="c004R11" type="column" n="R11">病目　眞珠散　百　白粉　白<unclear>礬</unclear>　塩<hi rend="small">各等ト</hi>　<unclear>麝</unclear>香<hi rend="small">少</hi>蜜煉ニシテ用也</ab>
+<ab xml:id="c004R12" type="column" n="R12">病目血多ク或ハ血目草目等ノ血ヲ多キ眼ヲ治之法</ab>
+<ab xml:id="c004R13" type="column" n="R13">茗石　石<unclear>美</unclear>　寒水<hi rend="small">各二両</hi>　塩<hi rend="small">少</hi>　硼<hi rend="small">少</hi>　童<hi rend="small">〃</hi>　生脳<hi rend="small">〃</hi>　辰<hi rend="small">〃</hi>　蜜煉点スルナリ</ab>
+<ab xml:id="c004L01" type="column" n="L01">病眼及風眼虚眼冷热之症ヲ治ス</ab>
+<ab xml:id="c004L02" type="column" n="L02">△香<unclear>槐</unclear>散　陳　香附　耳　紫　<hi rend="small">頭痛芎ノ血サ止是冷ニハ当歸｜赤筋アルニハ木通桑白皮可ニ</hi>　又敗毒散モ可ニ</ab>
+<ab xml:id="c004L03" type="column" n="L03">外障　此症大抵上熱ヨリ發ス或ハ風眼ニ病眼等ノ惡血強盛ナルヲ養生アシクテ</ab>
+<ab xml:id="c004L04" type="column" n="L04">終ニ外障トナルナリ</ab>
+<ab xml:id="c004L05" type="column" n="L05">△洗肝湯　肝太過シテ眼病ヲナシ眼赤ク腫テ開キ難キ膜星生シ終ニ外障</ab>
+<ab xml:id="c004L06" type="column" n="L06">トナルヲ治スル方　歸　芍　独　風　<unclear>梔</unclear>　將　川　耳</ab>
+<ab xml:id="c004L07" type="column" n="L07">△虎肉散　星外障一切ノ眼ニ可ナリ　虎肉<hi rend="small">一戔</hi>牡蛎<hi rend="small">二戔</hi>虎骨<hi rend="small">一戔</hi></ab>
+<ab xml:id="c004L08" type="column" n="L08">辰<hi rend="small">五ト</hi>　射<hi rend="small">一ト</hi>　茗<hi rend="small">〃</hi>　以上極細末トシ点ス痛アラハ乳汁而点スルナリ</ab>
+<ab xml:id="c004L09" type="column" n="L09">草膜　是ハ春秋二季ニ發ス</ab>
+<ab xml:id="c004L10" type="column" n="L10">△四物湯　亦ハ川芎湯主之其方　歸<hi rend="small">大</hi>　術<hi rend="small">大</hi>　地黄<hi rend="small">大</hi>　芍<hi rend="small">中</hi>　茯<hi rend="small">中</hi>　川芎<hi rend="small">大ニ</hi></ab>
+<ab xml:id="c004L11" type="column" n="L11">人参<hi rend="small">少</hi></ab>
+<ab xml:id="c004L12" type="column" n="L12">△菊花散　菊<hi rend="small">大</hi>　芎　連　地　賊　前<hi rend="small">少</hi>　百　耳　右水煎而用ユ</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">賊膜　タヽレ膜モ同シアツカ子ヲ以テ治ス</ab>
+<ab xml:id="c005R02" type="column" n="R02">△大黄湯　將<hi rend="small">三両</hi>　芎　桃<hi rend="small">各二両</hi>　芩<hi rend="small">一戔</hi>　連　当<hi rend="small">各二両</hi>　菊<hi rend="small">一戔</hi>　食后ニ服ス</ab>
+<ab xml:id="c005R03" type="column" n="R03">△蘆岩膏</ab>
+<ab xml:id="c005R04" type="column" n="R04">虫膜</ab>
+<ab xml:id="c005R05" type="column" n="R05">△瀉肝湯　爛レ目ニモ良シ　<unclear>梔</unclear>　荊　將　耳<hi rend="small">各六ト</hi>　以上温服</ab>
+<ab xml:id="c005R06" type="column" n="R06">夫虫膜トハ上下ノ瞼并ニ大眥小眥爛痒ク忍ベカラス是ヲ治スルニハ先ツ金ニテ</ab>
+<ab xml:id="c005R07" type="column" n="R07">燒目之内ヱサワルベカラス凡ソ此症ハ心ノ藏ノ惡血虫トナリテ寒熱スルナリ亦肝</ab>
+<ab xml:id="c005R08" type="column" n="R08">ノ惡血トモ云フ也</ab>
+<ab xml:id="c005R09" type="column" n="R09">爛目</ab>
+<ab xml:id="c005R10" type="column" n="R10">△聖草散</ab>
+<ab xml:id="c005R11" type="column" n="R11">蝉膜　此症ハ白眼ニ蝉ノ羽ノ如クノ物出漸々烏睛ニ入</ab>
+<ab xml:id="c005R12" type="column" n="R12">△地黄湯　当<hi rend="small">三両</hi>芍<hi rend="small">二両</hi>將<hi rend="small">〃</hi>芎<hi rend="small">三ト</hi>地　連<hi rend="small">同</hi>耳<hi rend="small">少</hi></ab>
+<ab xml:id="c005R13" type="column" n="R13">△竜脳散</ab>
+<ab xml:id="c005L01" type="column" n="L01">分<hi rend="small">レ</hi>膜　是ヲ千膜ノ内ニテ軽症ナリ切取ルコト勿<hi rend="small">レ</hi></ab>
+<ab xml:id="c005L02" type="column" n="L02">△退血湯　<unclear>槐</unclear>　紅　芎　將　賊　芩<hi rend="small">各二両</hi>　耳<hi rend="small">少</hi>　芍　地　芍<hi rend="small">各二両</hi></ab>
+<ab xml:id="c005L03" type="column" n="L03">△眞珠散</ab>
+<ab xml:id="c005L04" type="column" n="L04">輪目　初烏睛ヨリ三角目ノ如キ者出テ夫ヨリ段々ニ童子ニ入滿月ノ如</ab>
+<ab xml:id="c005L05" type="column" n="L05">成ル者ナリ</ab>
+<ab xml:id="c005L06" type="column" n="L06">△補眼散　芍　地　將　芩　当<hi rend="small">各四分</hi>芎　香附<hi rend="small">各八ト</hi>耳<hi rend="small">少</hi></ab>
+<ab xml:id="c005L07" type="column" n="L07">△清明丹　竜脳<hi rend="small">四ト</hi>　蘆岩<hi rend="small">一戔</hi>　寒石　生<unclear>白</unclear><hi rend="small">各一戔</hi>　丹砂<hi rend="small">八ト</hi>　光明丹之コトナリ</ab>
+<ab xml:id="c005L08" type="column" n="L08">右細末蜜煉リ</ab>
+<ab xml:id="c005L09" type="column" n="L09">星目</ab>
+<ab xml:id="c005L10" type="column" n="L10">△加減四物湯　当<hi rend="small">大</hi>　芎<hi rend="small">大</hi>　<unclear>麹</unclear><hi rend="small">中</hi>地<hi rend="small">大</hi>　桃<hi rend="small">小</hi>木通<hi rend="small">小</hi></ab>
+<ab xml:id="c005L11" type="column" n="L11">△玉花丹　点　△芦岩散　見合</ab>
+<ab xml:id="c005L12" type="column" n="L12">夫此ハ一切ノマケ出ルカス浮テ出ソノ形凸ノ如ニシテ藥ヲ以テ治スルニ浮テ凹ノ如ニ成</ab>
+<ab xml:id="c005L13" type="column" n="L13">ナリ早ク藥ヲ以テ是ヲ治スベシ或日生目ハ元白膜ヨリ紫色ノ筋出テ黒眼ニ入</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">者也此症ハ皆冷氣ヲ受テヨリ發スルナリ又風眼ノ如ク申酉ノコロヨリ身毛ヨタツ</ab>
+<ab xml:id="c006R02" type="column" n="R02">○傳ニ云世ノ人三十星ノ根元ヲ知ラスメ目瘡ト見誤<unclear>支</unclear>多シ目瘡ハ白膜ト烏睛</ab>
+<ab xml:id="c006R03" type="column" n="R03">トノアイタヨリ出ル者也星ハ五里子ト黒玉ノ間ヨリ出疼痛多シ是ヲヨク</ab>
+<ab xml:id="c006R04" type="column" n="R04">見分テ治ヘシ亦日外障黒眼ノコヽ波ニ有テ後三所ニ集リテ星トナル</ab>
+<ab xml:id="c006R05" type="column" n="R05">症アリ其症甚タシ如是ニハ角石散ヲ用又日白眼ノグルリニ肉血出黒眼ノ</ab>
+<ab xml:id="c006R06" type="column" n="R06">上下或ハ大眥ノ一方ニ大ナル星生スルアリ是ヲ星ト名大車ノ症也</ab>
+<ab xml:id="c006R07" type="column" n="R07">篠推　其形烏睛之中ニ村雨ノ如ナル物出テ高低ナク黒眼ト平ニ出ル者ナリ</ab>
+<ab xml:id="c006R08" type="column" n="R08">夫此症多シ此症ハ容易ニ治シカタシ自然ヲ以テ治スヘシ</ab>
+<ab xml:id="c006R09" type="column" n="R09">△川芎散　芎<hi rend="small">大</hi>　荷<hi rend="small">中</hi>　芍<hi rend="small">大</hi>　芷<hi rend="small">中</hi>　当　柴<hi rend="small">各大</hi>　耳<hi rend="small">少</hi>　右水煎食后ニ可服</ab>
+<ab xml:id="c006R10" type="column" n="R10">△竜脳散　脳<hi rend="small">四ト</hi>　射<hi rend="small">二ト</hi>白<unclear>礬</unclear><hi rend="small">四ト</hi>塩砂<hi rend="small">四ト</hi>石<unclear>美</unclear><hi rend="small">二両半</hi>辰<hi rend="small">半両</hi>蓬砂　貝歯<hi rend="small">各一両</hi></ab>
+<ab xml:id="c006R11" type="column" n="R11">眞珠<hi rend="small">四ト</hi>　雀貝<hi rend="small">一両</hi>黄丹<hi rend="small">半両</hi>　鉛<hi rend="small">四ト</hi>草艾<hi rend="small">四ト</hi>　角石<hi rend="small">四ト</hi>　白<unclear>香</unclear><hi rend="small">一ト</hi>　代赭石</ab>
+<ab xml:id="c006R12" type="column" n="R12">根石<hi rend="small">各四ト</hi>　右極細末点ス</ab>
+<ab xml:id="c006L01" type="column" n="L01">疔目</ab>
+<ab xml:id="c006L02" type="column" n="L02">△補眼散　雲<hi rend="small">五両</hi>　参　当<hi rend="small">各二両</hi>陳<hi rend="small">三両</hi>菊<hi rend="small">二両</hi>風<hi rend="small">二両</hi>耳<hi rend="small">サ</hi>術<hi rend="small">二両</hi>　右為丸六十粒ツヽ用</ab>
+<ab xml:id="c006L03" type="column" n="L03">上氣膜</ab>
+<ab xml:id="c006L04" type="column" n="L04">○夫上氣膜云ハ其形病目之如ク眼中トサカノ血ノ如ク紅ノ筋大ニ出者也</ab>
+<ab xml:id="c006L05" type="column" n="L05">△除血湯　將<hi rend="small">二戔</hi>芎<hi rend="small">一戔</hi>芍　芩　連　桃<hi rend="small">各三戔</hi>当<hi rend="small">二戔</hi>王心<hi rend="small">一戔</hi>　耳<hi rend="small">サ</hi>　右煎服</ab>
+<ab xml:id="c006L06" type="column" n="L06">△大明散</ab>
+<ab xml:id="c006L07" type="column" n="L07">血道目</ab>
+<ab xml:id="c006L08" type="column" n="L08">△当歸湯　兼用　洗藥　紅花湯</ab>
+<ab xml:id="c006L09" type="column" n="L09">△紅花散　紅　菊　車　黄百　艾葉<hi rend="small">各等ト</hi>　温湯而洗　貼藥　芦岩膏</ab>
+<ab xml:id="c006L10" type="column" n="L10">内障　主治△二和湯△芦岩膏△竜<unclear>脳</unclear>散　針之受　三分半童子ニ入ル</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">又主目瞭ニハ四分入ル　針目ニハ芎ヲ忌針后当归加將湯七日間一日三服</ab>
+<ab xml:id="c007R02" type="column" n="R02">食后ニ用ユ</ab>
+<ab xml:id="c007R03" type="column" n="R03">夫レニ三種アリ一ツハ黒白ノ花散乱スル是也又一ツハ黒繩ノ如キモノ飛有又一ツニ</ab>
+<ab xml:id="c007R04" type="column" n="R04">ハ大ナル物飛テモノアリ此ニ症ハ肝太過ヨリ生而初ニ疼痛スルアリ是ハ膿</ab>
+<ab xml:id="c007R05" type="column" n="R05">内障ト成ルニ疼ナキハ黒〻ト成ル初發童子少シ大ニ成漸々ニ黒ミヲ増</ab>
+<ab xml:id="c007R06" type="column" n="R06">青黒云ハ　玉明湯　沈　橘　竹　参　連　肉　白　豆　羌<hi rend="small">各等分</hi>　耳</ab>
+<ab xml:id="c007R07" type="column" n="R07">内障五色共ニ△眞珠散</ab>
+<ab xml:id="c007R08" type="column" n="R08">△眞珠散　珠<hi rend="small">二両</hi>　硼　蛇骨<hi rend="small">各三ト</hi>　竜<unclear>脳</unclear><hi rend="small">一ト</hi>　塩硝　谷　鉛<hi rend="small">二ト</hi>射<hi rend="small">四ト</hi>極細末トシ点ス</ab>
+<ab xml:id="c007R09" type="column" n="R09">中障　△加減茶調散△芦岩圓△洗藥△艾葉黄連湯　艾<hi rend="small">大</hi>　連<hi rend="small">少</hi></ab>
+<ab xml:id="c007R10" type="column" n="R10">夫中障ハ其形黒眼ニ鹿ノ毛ノ如クナル物コヽカシコニ有テ白障又ハ膜ノ如ク</ab>
+<ab xml:id="c007R11" type="column" n="R11">長キ物モアリ後ニハ一所ニ衆リテ童子ニ入薄皮三重ノ下ニ遠山ノ雪ノ如ク見ル</ab>
+<ab xml:id="c007R12" type="column" n="R12">ナリ是ノ症産後ニマヽアリ　<unclear>槐</unclear>木湯主之</ab>
+<ab xml:id="c007R13" type="column" n="R13">△眞珠散主之　芦<hi rend="small">三戔</hi>　茗<hi rend="small">五ト</hi>　寒水<hi rend="small">一戔</hi>　貝石<hi rend="small">五ト卵殻ナリ</hi>　<unclear>麝</unclear>香<hi rend="small">二ト</hi>　天石<hi rend="small">一戔</hi>　右極細末メ点ス</ab>
+<ab xml:id="c007L01" type="column" n="L01">虚眼　△四物湯　荊　希　桃仁　<unclear>梔</unclear>子<hi rend="small">竜<unclear>脳</unclear>ヲ忌ム</hi>△白聖散　△玉花丹　内虚甚キ</ab>
+<ab xml:id="c007L02" type="column" n="L02">モノニハ△六味地黄湯加イズイ　芦岩膏△香<unclear>槐</unclear>散△芦岩散△眞珠散</ab>
+<ab xml:id="c007L03" type="column" n="L03">夫<hi rend="small">レ</hi>如此ノ症ハ其形上ハ清光アリテ瞳子ノ色清光ナクメ見エカスル者也コノ</ab>
+<ab xml:id="c007L04" type="column" n="L04">病因ハ冬ニ至リ寒天ニ遠路ヲ行雪風ニ当リニ血液寒氣ニヲサレ發氣ヲツク</ab>
+<ab xml:id="c007L05" type="column" n="L05">ミ又ハ炎天ニ右等ノ行歩シ或ハ心ヨリ發スルコトモアルナリ</ab>
+<ab xml:id="c007L06" type="column" n="L06">藤膜　当歸加大黄<hi rend="small">中</hi>柏<hi rend="small">〃</hi>菊<hi rend="small">大</hi>△竜<unclear>脳</unclear>散△芦岩圓洗藥云　艾連荊紅柏<hi rend="small">各等分</hi></ab>
+<ab xml:id="c007L07" type="column" n="L07">枯<unclear>礬</unclear></ab>
+<ab xml:id="c007L08" type="column" n="L08">縛膜　△石膏散<hi rend="small">一名大白散</hi>　洗藥艾連湯　切アト深キ寸ハバルサモヲサスヘシ</ab>
+<ab xml:id="c007L09" type="column" n="L09">胞ヨリ白眼ヱトビツキ縛ルナリ切取ヘシ　茶調散ニ加桃仁</ab>
+<ab xml:id="c007L10" type="column" n="L10">弱目　△玉花丹<hi rend="small">卵ノ白末ニテ貼ル又乳汁ニテモ｜ヨシ</hi>△茶調散　洗藥防風羌活湯</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">風　羌　車前<hi rend="small">各中</hi>　柏<hi rend="small">大</hi></ab>
+<ab xml:id="c008R02" type="column" n="R02">金匱腎氣丸ニイズイヲ大ニ加ルナリ</ab>
+<ab xml:id="c008R03" type="column" n="R03">此症ノ形烏睛ト白膜共ニ包ミ黒クテ黒白ノサカイ見エ難ク眼セイ弱キ</ab>
+<ab xml:id="c008R04" type="column" n="R04">故ニ丹砂朱砂強キハ惡シ總シテ虚弱ノ人ノ眼病ニハ莬絲丸ヲ用ユヘシ</ab>
+<ab xml:id="c008R05" type="column" n="R05">△莬絲丸方　車前　当　地　莬絲　蜜ニテ丸トス小豆ノ大サ三十粒ツヽ用ユ</ab>
+<ab xml:id="c008R06" type="column" n="R06">峯雲膜　△茶調散ニ菊花　覆盆葉　蘆岩膏</ab>
+<ab xml:id="c008R07" type="column" n="R07">是乳液ノ凝リテ生ス又湿ヨリモ生ス肝火ヨリモ生ス下ヨリ生シテ登ル</ab>
+<ab xml:id="c008R08" type="column" n="R08">也切ヘカラス　玉花丹　洗肝散　加菊<hi rend="small">大</hi></ab>
+<ab xml:id="c008R09" type="column" n="R09">其形黒眼ニ白物アリ遠山ノ峯ニ白雲ノカヽリタル如ク其下地ニ膜</ab>
+<ab xml:id="c008R10" type="column" n="R10">筋カスカニ見エルナリ</ab>
+<ab xml:id="c008R11" type="column" n="R11">浮雲膜　同前文字ノ如シ是皆外障ノ下地也雲膜ノ如キ〻カスミノカヽリタル</ab>
+<ab xml:id="c008R12" type="column" n="R12">云ナリ　主治同上　△独活湯　独　当　芍　芎　將　<unclear>梔</unclear>　芩　風　耳<hi rend="small">各六分</hi></ab>
+<ab xml:id="c008L01" type="column" n="L01">簾膜　切ルヘシ　△防風三物湯　加菊　芦岩膏　又胞ニ青藥散ヲ付ヘシ</ab>
+<ab xml:id="c008L02" type="column" n="L02">是肺ヨリ生シテ目大ニ腫レ涙多出走スルナリ大小眥ニ温金ヲシテ可ナリ</ab>
+<ab xml:id="c008L03" type="column" n="L03">△洗眼散　芍<hi rend="small">二ト</hi>当<hi rend="small">三ト</hi>羌<hi rend="small">二ト</hi>風<hi rend="small">二両</hi>芎<hi rend="small">二ト</hi>將<hi rend="small">二ト</hi>耳<hi rend="small">少</hi>草决<hi rend="small">二両ヲ加フ</hi></ab>
+<ab xml:id="c008L04" type="column" n="L04">△虎珠散　点ス</ab>
+<ab xml:id="c008L05" type="column" n="L05">痒膜　△防風通聖散　△艾葉黄連湯　古<unclear>礬</unclear></ab>
+<ab xml:id="c008L06" type="column" n="L06">楊膜　是則木ノ枝ヲ見カ如ク下ヨリ赤筋生ス切ル不可ナリ△茶調散</ab>
+<ab xml:id="c008L07" type="column" n="L07">△<unclear>槐</unclear>木湯　△芦岩散　△白聖散　一日ニ三度ツヽ温金</ab>
+<ab xml:id="c008L08" type="column" n="L08">古血膜　此症ハ其形大小眥ヨリ一文字ニ膜筋通ルナリ刀ニテ切リ温金ヲ用ユ</ab>
+<ab xml:id="c008L09" type="column" n="L09">△蘆岩散　△当歸湯</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">血翳<hi rend="small">エイ</hi>膜　此症ハ其形下瞼ノ辺ヨリ血筋出努肉ニ生テ色黒シ煖藥〆ヨシ</ab>
+<ab xml:id="c009R02" type="column" n="R02">大小眥ヨリ血ヲ取ルヘシ△茶調散加將<hi rend="small">大</hi>羌<hi rend="small">大</hi>風<hi rend="small">〃</hi>△眞珠散△芦岩膏</ab>
+<ab xml:id="c009R03" type="column" n="R03">打目　后ニ内障トナル△羚羊角湯　柴<hi rend="small">二両</hi>芩<hi rend="small">〃</hi>羚<hi rend="small">〃</hi>当<hi rend="small">三両</hi>羌<hi rend="small">〃</hi>　耳<hi rend="small">少</hi></ab>
+<ab xml:id="c009R04" type="column" n="R04">△点藥　家方<hi rend="small">ヘルフス</hi>柏研　大<unclear>朱</unclear>　醋解点ス</ab>
+<ab xml:id="c009R05" type="column" n="R05">刺目　黄弓湯　当<hi rend="small">二両</hi>地<hi rend="small">一戔</hi>芩<hi rend="small">二戔</hi>連<hi rend="small">二両</hi>芍<hi rend="small">〃</hi>將<hi rend="small">三両</hi>木賊<hi rend="small">二両</hi>○点ハ家方</ab>
+<ab xml:id="c009R06" type="column" n="R06">禾目　点藥家法　加減四物湯</ab>
+<ab xml:id="c009R07" type="column" n="R07">薄係膜　△補陽丸　地黄<hi rend="small">大</hi>　亀板<hi rend="small">〃</hi>　知母<hi rend="small">中</hi>　百<hi rend="small">〃</hi>　右扁豆之大サ如ク丸ヘシ</ab>
+<ab xml:id="c009R08" type="column" n="R08">目<unclear>眩</unclear>　△川芎地黄湯　芎<hi rend="small">大</hi>　術<hi rend="small">〃</hi>　当<hi rend="small">中</hi>　葛<hi rend="small">大</hi>参<hi rend="small">小</hi>　耳<hi rend="small">少</hi>芍<hi rend="small">大</hi>茯<hi rend="small">大〃</hi>地<hi rend="small">大〃</hi></ab>
+<ab xml:id="c009L01" type="column" n="L01">カケ藥△燒石膏△后芦岩散○瞼ニ塗ル藥方　石<hi rend="small">二ト</hi>塩砂<hi rend="small">二ト</hi>　青藥<hi rend="small">二分</hi></ab>
+<ab xml:id="c009L02" type="column" n="L02">白<unclear>礬</unclear><hi rend="small">二ト</hi>　右乳汁ニ而煉リ付ルナリ</ab>
+<ab xml:id="c009L03" type="column" n="L03">目菌<hi rend="small">クサヒラ</hi>　山藥　イカノ甲<hi rend="small">古程ヨシ</hi><hi rend="small">各一戔</hi>　右極細末ニシテ乳汁而点ス但シ目草<hi rend="small">止</hi></ab>
+<ab xml:id="c009L04" type="column" n="L04">ル方也　△芦岩散　△川芎散　又四物湯モ良シ　当　芍<hi rend="small">各等ト</hi>　芎<hi rend="small">大</hi>　茯</ab>
+<ab xml:id="c009L05" type="column" n="L05">升　廣略　参<hi rend="small">小</hi>　地<hi rend="small">中</hi></ab>
+<ab xml:id="c009L06" type="column" n="L06">光散膜　此症ハ白膜ニコヽカシコニ黒点アリテ光散スルモノナリ故ニ名ク</ab>
+<ab xml:id="c009L07" type="column" n="L07">△補榮湯　白木<hi rend="small">大</hi>　当　菊　沙参　陳<hi rend="small">各中</hi>　風<hi rend="small">大</hi>　術<hi rend="small">中大</hi>　耳<hi rend="small">少</hi>　△玉花散</ab>
+<ab xml:id="c009L08" type="column" n="L08">絲膜</ab>
+<ab xml:id="c009L09" type="column" n="L09">△柴胡湯　柴　荊　風　木賊<hi rend="small">中</hi>　連　蛇骨<hi rend="small">各大</hi>　地<hi rend="small">中</hi>柏<hi rend="small">小</hi>　当<hi rend="small">大</hi>　羌<hi rend="small">中</hi>耳<hi rend="small">少</hi></ab>
+<ab xml:id="c009L10" type="column" n="L10">△芦岩散</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">毛膜</ab>
+<ab xml:id="c010R02" type="column" n="R02">△薄荷湯　芎　菊　薄　紫　荊　蛇骨　將　耳　青皮　芍<hi rend="small">各等ト</hi></ab>
+<ab xml:id="c010R03" type="column" n="R03">△石膏散</ab>
+<ab xml:id="c010R04" type="column" n="R04">肉膜　五加皮湯　地　五加皮　当　蛇骨　柏　連　木香　青皮　芎　將</ab>
+<ab xml:id="c010R05" type="column" n="R05"><unclear>羚</unclear><hi rend="small">ト</hi>　△芦岩膏　△蒸藥</ab>
+<ab xml:id="c010R06" type="column" n="R06">又方　降火散　知母　地　芎　肉從　柏　連　青皮<hi rend="small">各大</hi>木香<hi rend="small">小</hi></ab>
+<ab xml:id="c010R07" type="column" n="R07">点　丹珠散　石<unclear>美</unclear><hi rend="small">三ト</hi>　虎肉<hi rend="small">下</hi>辰砂<hi rend="small">二ト</hi>貝歯<hi rend="small">一ト</hi>寒水<hi rend="small">三ト</hi>竜<unclear>脳</unclear>　眞珠<unclear>羚</unclear></ab>
+<ab xml:id="c010R08" type="column" n="R08">閉膜　木賊湯　木賊<hi rend="small">大</hi>　疾莉<hi rend="small">〃</hi>羌<hi rend="small">中</hi>芎<hi rend="small">〃</hi>將<hi rend="small">小</hi>耳<hi rend="small">少</hi></ab>
+<ab xml:id="c010R09" type="column" n="R09">△根岩散　芦岩　重キ症ニハ蒸藥</ab>
+<ab xml:id="c010L01" type="column" n="L01">血眼膜　此症ハ黒眼ニ血腸多ク出其色黒ニ疼痛メコヽカシコニ星アルコトニシテ</ab>
+<ab xml:id="c010L02" type="column" n="L02">△玉花丹　カロキハ芦岩</ab>
+<ab xml:id="c010L03" type="column" n="L03">△三黄調血湯　熱強壮ニ此方可ニ　芩　連　將<hi rend="small">各大</hi>　百<hi rend="small">中</hi>　<unclear>槐</unclear>木<hi rend="small">〃</hi>　木賊<hi rend="small">中</hi></ab>
+<ab xml:id="c010L04" type="column" n="L04">鈎膜　此症ハ大小眥ヨリ血筋出烏睛瞳子ノ上ニ通ルニシテ此症多クハ治難シ</ab>
+<ab xml:id="c010L05" type="column" n="L05">筋ヲ切リ温金ヲ当テヽ良シ</ab>
+<ab xml:id="c010L06" type="column" n="L06">△点　玄武　后芦岩　加味四物湯方中ニ風<hi rend="small">大</hi>山<unclear>梔</unclear><hi rend="small">大</hi>加フ</ab>
+<ab xml:id="c010L07" type="column" n="L07">水膜　其形蛙ノ哥袋ノ如クツヽミ黒クメ浮腫ルモノヽ白眼ニアレハ水膜黒眼</ab>
+<ab xml:id="c010L08" type="column" n="L08">アレハ顛障ト云大抵ニ血液ノ膜ヲ蒸サレ此症ヲナスナリ</ab>
+<ab xml:id="c010L09" type="column" n="L09">△敗毒散　防風通聖散　見合　石膏散</ab>
+<ab xml:id="c010L10" type="column" n="L10">蟹眼膜　其形筆ノ先ヲ見ルカ如ク童子ヘ吹出スモノナリ蟹ノ目ノ出ルカ</ab>
+<ab xml:id="c010L11" type="column" n="L11">如ク童子破レテ其童子ノハレヨリ物ヲ見ルナリ是ハ大変ノ目ナリ細キ金ヲ</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">以テ是ヲ切リ温金ヲ用ユヘシ</ab>
+<ab xml:id="c011R02" type="column" n="R02">△加減五香湯　薫陸<hi rend="small">一ト</hi>沈<hi rend="small">二ト</hi>木香<hi rend="small">一ト</hi>藿<hi rend="small">二ト</hi>芩<hi rend="small">二分</hi>將<hi rend="small">三ト</hi>乳<hi rend="small">一ト</hi>連</ab>
+<ab xml:id="c011R03" type="column" n="R03">二ト　右煎服　△眞珠散</ab>
+<ab xml:id="c011R04" type="column" n="R04">切膜　其形コヽカシコニ膜有テ其膜段々ニ眼ノ下キハニ下リ出ルナリ多クハ疼</ab>
+<ab xml:id="c011R05" type="column" n="R05">痛スルコト忍カタシ准ニ大小眥ヨリ血出ルコトアリ故ニ切膜ト云</ab>
+<ab xml:id="c011R06" type="column" n="R06">△四氣湯　<unclear>梔</unclear>　芩<hi rend="small">各三両</hi>連　將<hi rend="small">各二両</hi>　芦岩散</ab>
+<ab xml:id="c011R07" type="column" n="R07">紅伽膜　此症ハ大眥ヨリ血筋出テ腫レルナリ瞼ヨリ出血スヘシ</ab>
+<ab xml:id="c011R08" type="column" n="R08">△明眼地黄圓　地<hi rend="small">大</hi>　只<hi rend="small">中</hi>　石解<hi rend="small">大</hi>　杏仁<hi rend="small">中</hi>牛膝<hi rend="small">大</hi>風<hi rend="small">中</hi>芍<hi rend="small">中</hi></ab>
+<ab xml:id="c011R09" type="column" n="R09">点　芦岩　蒸藥</ab>
+<ab xml:id="c011R10" type="column" n="R10">白膜　只痒クメ痛マス薄白キ筋眼中ニカヽリ此症ハ外障ト成ル也</ab>
+<ab xml:id="c011L01" type="column" n="L01">△四物湯　△敗毒散　合方　石膏散</ab>
+<ab xml:id="c011L02" type="column" n="L02">赤膜　此症ハ肝ノ爵血ヨリ發スル黄色ノ筋水輪ニカヽリ障リヲナス也</ab>
+<ab xml:id="c011L03" type="column" n="L03">△黄連解毒湯ニ<unclear>槐</unclear>木　白芷ヲ加テ可也　△石膏散</ab>
+<ab xml:id="c011L04" type="column" n="L04">青膜　其形青クメ少シ赤シ強ク障リヲナス肝ニ入タル風乳液ニ入タルニシテ</ab>
+<ab xml:id="c011L05" type="column" n="L05">△洗肝散　当　芍<hi rend="small">各二両</hi>独<hi rend="small">二戔</hi>風　<unclear>梔</unclear>　將<hi rend="small">各二両</hi>耳<hi rend="small">少</hi>芎<hi rend="small">二戔ト</hi></ab>
+<ab xml:id="c011L06" type="column" n="L06">右為細末壱戔ツヽ食后ニ可服也　芦岩散</ab>
+<ab xml:id="c011L07" type="column" n="L07">努肉　△茶調散　△石膏散　△根石散　△芦岩　△菩薩散　雲　風</ab>
+<ab xml:id="c011L08" type="column" n="L08">蒺莉<hi rend="small">各大</hi>荊<hi rend="small">中</hi>耳<hi rend="small">小</hi></ab>
+<ab xml:id="c011L09" type="column" n="L09">客<unclear>呉</unclear>膜　其形大小眥ニ血肉<hi rend="small">ニク</hi>アツマリ黒眼童子ノホトリニ浮雲ノ如ク白</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">翳カヽリ是ハ治シ易シ</ab>
+<ab xml:id="c012R02" type="column" n="R02">△續黄湯<hi rend="small">トウ</hi>　百<hi rend="small">大</hi>　連<hi rend="small">〃</hi>　芩<hi rend="small">〃</hi>　將<hi rend="small">中</hi>　術<hi rend="small">中</hi>　芦岩　又玉花散</ab>
+<ab xml:id="c012R03" type="column" n="R03">帚<hi rend="small">ホフキ</hi>星　其形帚星ノ出タル如ク童子ヲメクリ圍テ出ルナリ百日過ハ不治心</ab>
+<ab xml:id="c012R04" type="column" n="R04">腎ノ虚ナリ　△十全大補湯ニ加イズイ<hi rend="small">大</hi>　白砂丹</ab>
+<ab xml:id="c012R05" type="column" n="R05">膜目　此症何ノ眼ニカキラス出ル者也形目ノアト先キニ黄色ナル者アリ是</ab>
+<ab xml:id="c012R06" type="column" n="R06">大変ナリ后ニハ種々ニ変スルナリ風毒上ヲ攻メ血液乾キ乳液ヲ吸上ル故ニ此症<hi rend="small">ヲナス</hi></ab>
+<ab xml:id="c012R07" type="column" n="R07">△决明湯　柴　連　術　竹葉　紫根　菊　耳<hi rend="small">各六ト</hi></ab>
+<ab xml:id="c012R08" type="column" n="R08">△芦岩膏　△玉花丹　見合</ab>
+<ab xml:id="c012R09" type="column" n="R09">肉眼　是目ノ内ニ肉ノ生スル也血氣往盛ナル寸ハ風寒血液ト膜ノ内ニ入テ此</ab>
+<ab xml:id="c012R10" type="column" n="R10">症ヲナリ　△風飲　風　朱　羌　柴　芩　耳<hi rend="small">各六ト</hi>△石<unclear>美</unclear>散</ab>
+<ab xml:id="c012L01" type="column" n="L01">目瘡　食塩　辰　右極為細末燈心ノ大サニテサス</ab>
+<ab xml:id="c012L02" type="column" n="L02">△五黄湯　<unclear>梔</unclear>　百<hi rend="small">各二戔</hi>將<hi rend="small">二両</hi>連<hi rend="small">二両</hi>芩<hi rend="small">三両</hi></ab>
+<ab xml:id="c012L03" type="column" n="L03">△家法　白丹水　又方角石<hi rend="small">一戔</hi>明<unclear>礬</unclear><hi rend="small">三ト</hi>　右末メ乳汁而解キ点ス</ab>
+<ab xml:id="c012L04" type="column" n="L04">多涙眼　涙多出腎積虚之メ肝ニ風邪アツテ其風肺ニウツル寸ハ皆作此症</ab>
+<ab xml:id="c012L05" type="column" n="L05">△蔓荊湯　風眼疼痛諸眼ニ可也蔓<hi rend="small">大</hi>桔姜<hi rend="small">中</hi><unclear>梔</unclear>　柴<hi rend="small">各大</hi>荊艾<hi rend="small">中</hi>耳<hi rend="small">少</hi></ab>
+<ab xml:id="c012L06" type="column" n="L06">疼痛眼　△敗青散　家方　△白丹水</ab>
+<ab xml:id="c012L07" type="column" n="L07">眼腸　此症忽然トメ大ナル鳥ノ肝之如キナル者卒ニ出テ黒睛ヲツキ烏睛</ab>
+<ab xml:id="c012L08" type="column" n="L08">ニ入テ障ヲナス也△川芎湯　芎<hi rend="small">中</hi>術<hi rend="small">〃</hi>当<hi rend="small">〃</hi>地<hi rend="small">大</hi>芍<hi rend="small">中</hi>眼石<hi rend="small">茗芍根也</hi><hi rend="small">中</hi></ab>
+<ab xml:id="c012L09" type="column" n="L09">人参<hi rend="small">小</hi>　点藥　大明散</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">乱満膜　文字之通リニ血肉筋出ルナリ　△芍藥湯　主之</ab>
+<ab xml:id="c013R02" type="column" n="R02">△芍藥湯之方　芍　当　地　連　羌　芷　独　柴　人参　將<hi rend="small">各六分</hi></ab>
+<ab xml:id="c013R03" type="column" n="R03">点藥之方　△白砂丹</ab>
+<ab xml:id="c013R04" type="column" n="R04">多血眼　此症ハ先三黄湯ヲ用而后飲藥ヲ用テコノ症ヲ治ヘシ則四黄散</ab>
+<ab xml:id="c013R05" type="column" n="R05">ヲ可用四黄散方　將<hi rend="small">二戔</hi>連<hi rend="small">〃</hi>芩<hi rend="small">一戔五ト</hi><unclear>梔</unclear>子<hi rend="small">一戔ニ</hi></ab>
+<ab xml:id="c013R06" type="column" n="R06">目疣　△石膏散　△蓬砂散　○利眼湯之方　將<hi rend="small">大</hi>　升<hi rend="small">中</hi>　木通<hi rend="small">中大</hi><unclear>麹</unclear><hi rend="small">中</hi></ab>
+<ab xml:id="c013R07" type="column" n="R07">芩<hi rend="small">小</hi>　連<hi rend="small">少</hi>　当　芎<hi rend="small">各中</hi>　○蓬砂散　篠推目ニ撥ヲ治ス</ab>
+<ab xml:id="c013R08" type="column" n="R08">雀貝<hi rend="small">一ト</hi>射<hi rend="small">〃</hi>丹砂<hi rend="small">〃</hi>蓬砂<hi rend="small">〃</hi>眞珠<hi rend="small">〃</hi>貝石<hi rend="small">二ト</hi>白<unclear>礬</unclear><hi rend="small">五リ</hi>疼アラハ茗石ヲ加</ab>
+<ab xml:id="c013R09" type="column" n="R09">痘瘡目　玉花散　或ハ定公秘藥ヲ用ユ　大連羌飲</ab>
+<ab xml:id="c013L01" type="column" n="L01">疳眼　此症眼中ニ翳膜ナクメ申酉ノ刻ヨリ眼之光明ヲ失ヒ是ヲ鳥目ト</ab>
+<ab xml:id="c013L02" type="column" n="L02">名ケ湯水ヲ好壁土ヲ喰ナトスルクセ有テ疳目ト知ルベシ○赤蜻蛉ヲ黒燒</ab>
+<ab xml:id="c013L03" type="column" n="L03">ニ〆ゴ油ニテ煉点ス</ab>
+<ab xml:id="c013L04" type="column" n="L04">△治疳丹　三陵　莪　于藤　兵　桔　青木香　唐蒼　青皮</ab>
+<ab xml:id="c013L05" type="column" n="L05">各六分○肝目ニハ鱈ヲ兼用ス不重合スルコト有リ</ab>
+<ab xml:id="c013L06" type="column" n="L06">小児諸眼　小児諸病皆主之　△八味五香湯　唐木香　丁香</ab>
+<ab xml:id="c013L07" type="column" n="L07">薫陸　藿　將　沈　芩　連<hi rend="small">各六分</hi>　△芦岩膏</ab>
+<ab xml:id="c013L08" type="column" n="L08">遠視</ab>
+<ab xml:id="c013L09" type="column" n="L09">△天図丸　天図　地<hi rend="small">各四両</hi>　只　菊<hi rend="small">各三両</hi>　右蜜丸メ食後茶清送下</ab>
+<ab xml:id="c013L10" type="column" n="L10">又方</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">近眼</ab>
+<ab xml:id="c014R02" type="column" n="R02">○遠志　菖蒲<hi rend="small">各二両</hi>茯　参<hi rend="small">各一両</hi>以上蜜丸硃砂衣トナシ食后臨卧</ab>
+<ab xml:id="c014R03" type="column" n="R03">米飲送下</ab>
+<ab xml:id="c014R04" type="column" n="R04">諸眼ヲ治スル洗藥ノ方<hi rend="small">仲氏方</hi>　私便　虎皮<hi rend="small">古キヤワラカナル処ヲ少シ皮ヲカケ｜剃刀ニテ剃リ綿ニ包ミ上ノ便ニ浸シ</hi><hi rend="small">用ユ</hi></ab>
+<ab xml:id="c014R05" type="column" n="R05">又方　枯<unclear>礬</unclear>ヲ浸シ用ユ</ab>
+<ab xml:id="c014R06" type="column" n="R06">又方</ab>
+<ab xml:id="c014R07" type="column" n="R07">後世ニテ眼ヲ論ス　膜四十七　内障二十五</ab>
+<ab xml:id="c014R08" type="column" n="R08">膜トハ乳液ト血液トノ勝負ヲ云○障トハ水様液水<unclear>晶</unclear>液硝子液是ヲリ</ab>
+<ab xml:id="c014R09" type="column" n="R09">發スルヲ障ト云也</ab>
+<ab xml:id="c014R10" type="column" n="R10">外障血液ノ外邪ニカンセラルヲ云</ab>
+<ab xml:id="c014R11" type="column" n="R11">中障肝血ノ強勢ニテ水様液ヲ煎熱セシムル工ヘ烏睛ニ發氣ノコリ動カサ</ab>
+<ab xml:id="c014R12" type="column" n="R12">ルカ故ニ鹿ノ毛ノ如ヲ見ス漸々ニ遠山ニ雪ノ積ルカ如ナルヲ見ル如ニシテ中障<hi rend="small">ナル</hi></ab>
+<ab xml:id="c014L01" type="column" n="L01">内障　ウミニ障ハ水様液ノ煩クワン滯清水ノ廻ラサルカ故ニ視神経ノ熱ニ焦サレ</ab>
+<ab xml:id="c014L02" type="column" n="L02">漸々ニ水様液<unclear>靈</unclear>リヲ生シ水ノクサルカ故ニ水<unclear>晶</unclear>液ニトウサズ其水ノ凝テ水<unclear>晶</unclear></ab>
+<ab xml:id="c014L03" type="column" n="L03">液ニ付タルヲ青内障ト云而已</ab>
+<ab xml:id="c014L04" type="column" n="L04">内障　水様液ノ濁ラサルヲ云　二和湯</ab>
+<ab xml:id="c014L05" type="column" n="L05">五内障之次第</ab>
+<ab xml:id="c014L06" type="column" n="L06">白内障是ウミ〻也針スベシ</ab>
+<ab xml:id="c014L07" type="column" n="L07">黄〻　是ハ又白ヨリ変ジ来ルモノ也同前</ab>
+<ab xml:id="c014L08" type="column" n="L08">青矇〻　是則水様液ノニゴリ水<unclear>晶</unclear>液ノ場所ニ付スルナリ</ab>
+<ab xml:id="c014L09" type="column" n="L09">黒〻　是ハ水様液ノコリ硝子液ニ附着スルナリ</ab>
+<ab xml:id="c014L10" type="column" n="L10">赤〻　黒〻ノコリノ段ミニ水<unclear>晶</unclear>液硝子液ニ附シテ甚シキ者也不治トス</ab>
+<ab xml:id="c014L11" type="column" n="L11">中障　乳液ノコリタルナリ</ab>
+<ab xml:id="c014L12" type="column" n="L12">外障　血液ノ病キメ乳液ト混同スル也　<unclear>槐</unclear>木湯主之</ab>
+<ab xml:id="c014L13" type="column" n="L13">婦人内障ニハ二和湯モ用ヒ　当歸地黄湯</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">混ニテ内障來<hi rend="small">キタル</hi>ニハ　当歸地黄湯　二和湯ニ加辛夷</ab>
+<ab xml:id="c015R02" type="column" n="R02">血眼ニハニノ香忌ムベシ</ab>
+<ab xml:id="c015R03" type="column" n="R03">虚眼ニハ竜<unclear>脳</unclear>ヲ可忌也</ab>
+<ab xml:id="c015R04" type="column" n="R04">△寒水香　治一切諸眼疼痛ヲ</ab>
+<ab xml:id="c015R05" type="column" n="R05">寒水石<hi rend="small">一戔</hi>辰砂<hi rend="small">小</hi>明<unclear>礬</unclear><hi rend="small">一分二リ</hi>貝子<hi rend="small">一戔</hi>硼砂<hi rend="small">一分</hi>塩硝<hi rend="small">二分</hi>竜<unclear>脳</unclear><hi rend="small">小</hi></ab>
+<ab xml:id="c015R06" type="column" n="R06">右極細末ニシテ点ス</ab>
+<ab xml:id="c015R07" type="column" n="R07">△疼目塗藥　胞ノ腫レタルニ</ab>
+<ab xml:id="c015R08" type="column" n="R08">光明朱<hi rend="small">二目</hi>明<unclear>礬</unclear><hi rend="small">一戔</hi>五信子<hi rend="small">五分</hi>　右水ニテ解キスル也</ab>
+<ab xml:id="c015R09" type="column" n="R09">瞳子陥凹<hi rend="small">乾决</hi>　解毒湯　大柴胡湯　合方　可加竜且</ab>
+<ab xml:id="c015R10" type="column" n="R10">△解毒湯ノ方　連　芩　將　山<unclear>梔</unclear><hi rend="small">各六分</hi></ab>
+<ab xml:id="c015R11" type="column" n="R11">陥凹　△凉膈散</ab>
+<ab xml:id="c015R12" type="column" n="R12">偏月ニハ凉膈散　香附子　或ハ四物湯ニ柴胡竜且車前子香附子<hi rend="small">各六分</hi></ab>
+<ab xml:id="c015R13" type="column" n="R13">△虎肉散諸眼通用　虎肉　芦岩石　寒水石<hi rend="small">各一戔</hi>烏賊骨<hi rend="small">三分</hi>竜<unclear>脳</unclear><hi rend="small">少</hi>辰砂<hi rend="small">小</hi></ab>
+<ab xml:id="c015L01" type="column" n="L01">右極細末点ス</ab>
+<ab xml:id="c015L02" type="column" n="L02">△五臭膏　雞冠蜆肉ヲ生スル治ス　石<unclear>美</unclear><hi rend="small">一両</hi>眞珠<hi rend="small">一朱</hi>芦岩石　<unclear>麝</unclear>香</ab>
+<ab xml:id="c015L03" type="column" n="L03">小　煉汁ノコト　当<hi rend="small">三両</hi>連<hi rend="small">五両</hi>百<hi rend="small">三両</hi>風<hi rend="small">三両</hi>木賊<hi rend="small">五両</hi>艾葉<hi rend="small">三両</hi>永樂錢<hi rend="small">十文</hi></ab>
+<ab xml:id="c015L04" type="column" n="L04">水二升入一升ニ煎シ布コシニスル又煎ツメナツメ七分ニ煎煉ル</ab>
+<ab xml:id="c015L05" type="column" n="L05">△服藥之方　桑白皮　地骨皮　芩　吉<hi rend="small">各一戔</hi>耳<hi rend="small">少</hi></ab>
+<ab xml:id="c015L06" type="column" n="L06">△洗藥之方　紅　連　山<unclear>梔</unclear>　百　古<unclear>礬</unclear>　当<hi rend="small">各一戔</hi>赤芍　風<hi rend="small">五分</hi>桃仁<hi rend="small">三分</hi></ab>
+<ab xml:id="c015L07" type="column" n="L07">治倒睫拳毛　細　風　細　將　吉　羚角　黒奴<hi rend="small">六分</hi></ab>
+<ab xml:id="c015L08" type="column" n="L08">△防風飲子　治倒睫拳毛　連　参　風　葛　耳　当<hi rend="small">各一戔</hi>細　蔓荊</ab>
+<ab xml:id="c015L09" type="column" n="L09">矢　茵<hi rend="small">各三分</hi>　右水煎服若有翳障赤脉痛甚者　加大黄</ab>
+<ab xml:id="c015L10" type="column" n="L10">△雞肝丸　治疳目翳膜<hi rend="small">下利不止或未生翳膜｜至リ夜物不見ニヨシ</hi>雞肝<hi rend="small">大</hi>蓮肉<hi rend="small">中</hi>山藥<hi rend="small">〃</hi>薏苡仁<hi rend="small">〃</hi>　右糊丸</ab>
+<ab xml:id="c015L11" type="column" n="L11">△風散結湯　治脾輪生核　玄参　前胡　芍　芩　吉　風　敗　雲　芷　陳　天花粉</ab>
+<ab xml:id="c015L12" type="column" n="L12">湯火傷目藥　芦岩　連ノ煎汁ニテ煉ル<hi rend="small">卵之白末ニテ｜和メ点ス</hi></ab>
+<ab xml:id="c015L13" type="column" n="L13">△二和湯　参　白　决　当　車　殼　芷　芎　伏　解<hi rend="small">瘡毒ニハ辛イ｜大ニ加フ</hi></ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">△当归湯　血眼ニ用ユル藥婦ニ可也　香附、柴、圭、芍、当、耳、地、芩、紅、兵、杏、</ab>
+<ab xml:id="c016R02" type="column" n="R02">△当归地黄湯五ツノ内障ヲノケ但シ女人但　当　桃　地　芩　連　木　芋　車</ab>
+<ab xml:id="c016R03" type="column" n="R03">頭痛ニハ加呉茱</ab>
+<ab xml:id="c016R04" type="column" n="R04">△蒸藥之方　雀目<hi rend="small">二戔</hi>　將<hi rend="small">二戔五ト</hi>　連<hi rend="small">一戔</hi>　当<hi rend="small">一戔</hi>　榊葉<hi rend="small">六枚右水一合半ヲノ一合ニ煎シ蒸スカスニ｜二盃ノ一盃ニ煎三日ムス但シ目ノ内冷タラハ白芷ヲ</hi><hi rend="small">三日</hi><hi rend="small">加ナリ</hi></ab>
+<ab xml:id="c016R05" type="column" n="R05">△蛇骨散　何ニテモヨキ指藥　眞珠<hi rend="small">二朱</hi>辰砂<hi rend="small">一両</hi>石<unclear>美</unclear><hi rend="small">三分</hi>决明石<hi rend="small">一朱</hi>羊　竜<unclear>脳</unclear><hi rend="small">五リ</hi>鹿射香</ab>
+<ab xml:id="c016R06" type="column" n="R06">火　病目風眼膜霞クイマケ目草ヒラニヨシ</ab>
+<ab xml:id="c016R07" type="column" n="R07">△香<hi rend="small">下</hi>廣<hi rend="small">上</hi>圓　五内障一切諸眼ウスキヲ去ル總藥ナリ　辰<hi rend="small">一戔</hi>决明石<hi rend="small">二分</hi>角石<hi rend="small">二分</hi></ab>
+<ab xml:id="c016R08" type="column" n="R08">蛇骨<hi rend="small">四分</hi>敗子<hi rend="small">三分｜ホヽテカイ</hi>石<unclear>美</unclear><hi rend="small">七分</hi>眞姑<hi rend="small">三分</hi>滑石<hi rend="small">二分</hi>寒水<hi rend="small">二分</hi>芦岩<hi rend="small">五リ</hi>薫陸<hi rend="small">〃</hi>乳香<hi rend="small">九リ</hi></ab>
+<ab xml:id="c016R09" type="column" n="R09">△清明丹　諸血眼風眼上氣星目ニ点ス　竜<unclear>脳</unclear><hi rend="small">一朱</hi>芦<hi rend="small">一戔</hi>寒<hi rend="small">二戔</hi>貌<hi rend="small">一戔</hi>砒<hi rend="small">シンシヤ</hi><hi rend="small">二朱</hi>蜜煉ニス</ab>
+<ab xml:id="c016R10" type="column" n="R10">△大黄当归湯　針目脉<hi rend="small">下</hi>血<hi rend="small">上</hi>　当　芍　將　芩　芎<hi rend="small">針目忌</hi>　杏　加地黄</ab>
+<ab xml:id="c016R11" type="column" n="R11">△トニク半星　將　芩　風　薄<hi rend="small">各六分</hi>　右四味水煎服ス</ab>
+<ab xml:id="c016R12" type="column" n="R12">△点藥之方　貝子　眞<hi rend="small">各六分｜燒</hi>　針目ニ風気入タル腫ニ洗肝散川芎去用ユ</ab>
+<ab xml:id="c016R13" type="column" n="R13">△腫子散大ニ当归湯主之　虫殺症アリ　当　芍　芐　柴　芩　連　耳</ab>
+<ab xml:id="c016L01" type="column" n="L01">右水煎食后ニ服ス　散大ニハ五味　車<hi rend="small">大ニ加</hi>　針目ニハ將<hi rend="small">少加</hi></ab>
+<ab xml:id="c016L02" type="column" n="L02">血目童子ニ入針目川芎ヲ忌ム</ab>
+<ab xml:id="c016L03" type="column" n="L03">△大黄当归散　当　芎　芍　將　芩　杏　加生芐　水煎食后ニ服ス</ab>
+<ab xml:id="c016L04" type="column" n="L04">眼赤ク痛ミ赤マクサシヲ、イ涙多ク出ヲ治ス</ab>
+<ab xml:id="c016L05" type="column" n="L05">星外ヒ目瘡ノ症ニ宜シ</ab>
+<ab xml:id="c016L06" type="column" n="L06">△黄連湯　連　当　芐　芍　芎　百　芷　耳<hi rend="small">カシ腫フキニハ</hi>荊芥ヲ加フ　血盛ナルニハ連芍増柴ヲ加</ab>
+<ab xml:id="c016L07" type="column" n="L07">△玉明香　治諸眼寒水<hi rend="small">五ト</hi>芦岩<hi rend="small">一戔</hi>竜<unclear>脳</unclear><hi rend="small">二分｜燒</hi>　朱　桃花色　極細末点ス</ab>
+<ab xml:id="c016L08" type="column" n="L08">△爛目洗藥　菊　燈心草　艾　百<hi rend="small">各六ト</hi>　水煎ス</ab>
+<ab xml:id="c016L09" type="column" n="L09">△八明香　外障　腐菌藥　目瘡モ可ナリ　巴豆霜<hi rend="small">一戔</hi>胡外<hi rend="small">一ト</hi>南星<hi rend="small">一戔</hi>辰<hi rend="small">五戔</hi></ab>
+<ab xml:id="c016L10" type="column" n="L10">山梔皮<hi rend="small">五分</hi>　朱<hi rend="small">三分</hi>　乳香<hi rend="small">三ト</hi>　以上極末ヒマシ油ニテ煉合シ一日ニ三度ツヽ点スベシ</ab>
+<ab xml:id="c016L11" type="column" n="L11">△白治散　涙多クカスムニハ点ス　石膏<hi rend="small">一戔</hi>寒水<hi rend="small">一戔</hi>滑石<hi rend="small">五分</hi>黄丹<hi rend="small">二ト</hi>光明丹<hi rend="small">二ト</hi>右極末シ点ス</ab>
+<ab xml:id="c016L12" type="column" n="L12">△爛目之塗リ藥　朱<hi rend="small">二戔</hi><unclear>礬</unclear>石<hi rend="small">一戔</hi>五倍子<hi rend="small">五ト</hi>右極末水ニテトキ塗ル也</ab>
+<ab xml:id="c016L13" type="column" n="L13">一方　白丹<unclear>礬</unclear>加水ニシタシ点ス</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">疼痛眼治方　白丁香霜ニゴ油而トキ点ス忽ニ止ルコト妙</ab>
+<ab xml:id="c017R02" type="column" n="R02">痘ノ目ニ入タルヲフセクノ方　アワヒワタ共ニ五匁味噌汁<hi rend="small">二戔</hi>一合ニ煎シメ</ab>
+<ab xml:id="c017R03" type="column" n="R03">飲シムヘシ小児ハ乳母ニ用ユ</ab>
+<ab xml:id="c017R04" type="column" n="R04">酉目藥　乾漆<hi rend="small">三十目</hi>子ツミノ赤子<hi rend="small">七ツ</hi>山鳥ノ羽<hi rend="small">三マイ</hi>右三味霜リ　疣　子漆　車前</ab>
+<ab xml:id="c017R05" type="column" n="R05">夜明石<hi rend="small">各六ト</hi>白水而用ユ右細末也</ab>
+<ab xml:id="c017R06" type="column" n="R06">平疳清火湯　モウカンヲ治ス　柴　当　枸杞子　其枯草　芐　連　羌</ab>
+<ab xml:id="c017R07" type="column" n="R07">車<hi rend="small">各六ト</hi>　風気有眼ハ不用　輪月熱氣強ニ羚角ヲ加輪月ニ加五味子</ab>
+<ab xml:id="c017R08" type="column" n="R08">腫氣有眼ハ　將　香附子ヲ加フ</ab>
+<ab xml:id="c017R09" type="column" n="R09">茶調散　男子頭痛努肉腫脉ニ出テ痛ヲ治ス　藿　香附子　耳　風</ab>
+<ab xml:id="c017R10" type="column" n="R10">右細末メ茶而服ス</ab>
+<ab xml:id="c017R11" type="column" n="R11">シユムヲ好ム者ニハ石<unclear>美</unclear><hi rend="small">一戔</hi>片<unclear>脳</unclear><hi rend="small">二ト</hi>ヲ加フ也</ab>
+<ab xml:id="c017R12" type="column" n="R12">針目ノ当归湯　当归　杏仁　大黄　大芩　芍藥　<unclear>薑</unclear><hi rend="small">各六ト</hi></ab>
+<ab xml:id="c017R13" type="column" n="R13">風邪ニ中ラレストイヱトモ俄ニ眼赤ク痛ニハ</ab>
+<ab xml:id="c017L01" type="column" n="L01">△黄連湯　連　將　<unclear>梔</unclear><hi rend="small">各中</hi>芩<hi rend="small">大</hi>　耳　右水煎服ス</ab>
+<ab xml:id="c017L02" type="column" n="L02">風邪ニ中テ俄ニ眼赤ク腫レ涙多キニハ菊花湯　菊<hi rend="small">大ニ</hi>風　硝<hi rend="small">各中</hi>独<hi rend="small">大ニ</hi></ab>
+<ab xml:id="c017L03" type="column" n="L03">耳<hi rend="small">小</hi>煎服</ab>
+<ab xml:id="c017L04" type="column" n="L04">△芦岩散　芦<hi rend="small">一ト</hi>角石<hi rend="small">一ト</hi>眞珠<hi rend="small">少見ハ去</hi>辰<hi rend="small">小</hi>竜<unclear>脳</unclear><hi rend="small">小</hi>　米<hi rend="small">一粒</hi>計<hi rend="small">疼痛甚キニハ｜白丁香ヲ加フ</hi></ab>
+<ab xml:id="c017L05" type="column" n="L05">△大明散　濁障ヲ除ク聖藥　寒水<hi rend="small">一ト</hi>芦岩<hi rend="small">二ト</hi>蓬砂<hi rend="small">一ト</hi>石<unclear>美</unclear><hi rend="small">一ト</hi>生<unclear>脳</unclear><hi rend="small">ハリ</hi></ab>
+<ab xml:id="c017L06" type="column" n="L06">竜<unclear>脳</unclear><hi rend="small">四リ</hi>射<hi rend="small">小</hi>　右細末蜜煉リメ点ス</ab>
+<ab xml:id="c017L07" type="column" n="L07">△眞珠散　辰<hi rend="small">二ト</hi>硼<hi rend="small">三ト</hi>寒水<hi rend="small">一ト</hi>石<unclear>美</unclear><hi rend="small">三ト</hi>塩<hi rend="small">二ト</hi>眞珠<hi rend="small">四ト</hi>右細末点ス</ab>
+<ab xml:id="c017L08" type="column" n="L08">△撥雲散　羌　風　柴　芎　粉　術</ab>
+<ab xml:id="c017L09" type="column" n="L09">△疼痛目ニ用ノ藥　石<unclear>美</unclear><hi rend="small">極末</hi>辰砂ヲ加フ薄紅梅色ニシテ点ス</ab>
+<ab xml:id="c017L10" type="column" n="L10">△血眼ヲ治スルノ奇法　四物湯加桃仁牡丹大黄末　微利ニ三行忽治ス</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055557/canvas/17"/></div></body></text></TEI>

@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《眼科守株》（1824 年寫本，千葉大學附屬圖書館亥鼻分館，國書 300055557） / Ganka shushu — An Edo-Period Japanese Manuscript on Eye Disorders (1824)",
+  "url": "https://github.com/poplolioi11/chiba-300055557-ganka-shushu/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-27",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "眼科",
+    "Ophthalmology",
+    "眼科史",
+    "History of ophthalmology",
+    "眼疾",
+    "Eye diseases",
+    "眼部症狀",
+    "Eye symptoms",
+    "視覺障礙",
+    "Visual impairment",
+    "漢方醫學",
+    "Kampo medicine",
+    "醫學術語",
+    "Medical terminology",
+    "江戶時代",
+    "Edo period",
+    "醫學手稿",
+    "Medical manuscripts",
+    "傳抄",
+    "Manuscript transmission",
+    "片假名",
+    "Katakana",
+    "日語史",
+    "History of the Japanese language",
+    "數位人文",
+    "Digital humanities",
+    "眼科守株",
+    "Ganka shushu"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055557-ganka-shushu",
+  "license": "CC-BY-4.0"
+}
